@@ -1,0 +1,7 @@
+interface:
+  display_name: "Bienvenida de WhatsApp"
+  short_description: "Diseñar el primer mensaje según producto y anuncio"
+  brand_color: "#087560"
+  default_prompt: "Usa $icomfly-bienvenida. Diseña el mensaje inicial y el cronograma para el producto de esta campaña."
+policy:
+  allow_implicit_invocation: true

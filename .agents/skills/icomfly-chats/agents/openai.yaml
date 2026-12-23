@@ -1,0 +1,7 @@
+interface:
+  display_name: "Atención de WhatsApp"
+  short_description: "Detectar conversaciones pendientes y errores del bot"
+  brand_color: "#09765F"
+  default_prompt: "Usa $icomfly-chats. Revisa los chats de hoy y dime cuáles necesitan atención primero."
+policy:
+  allow_implicit_invocation: true

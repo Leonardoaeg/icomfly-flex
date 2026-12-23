@@ -1,0 +1,7 @@
+interface:
+  display_name: "Asistentes de iComfly"
+  short_description: "Verificar qué bot responde y aislar sus reglas"
+  brand_color: "#087560"
+  default_prompt: "Usa $icomfly-asistentes. Verifica qué asistente atiende este producto y simula errores de contexto antes de hacer cambios."
+policy:
+  allow_implicit_invocation: true

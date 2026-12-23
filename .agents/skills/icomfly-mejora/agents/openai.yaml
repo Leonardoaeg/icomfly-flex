@@ -1,0 +1,7 @@
+interface:
+  display_name: "Mejora del bot por producto"
+  short_description: "Convertir caídas de chats en reglas comprobables"
+  brand_color: "#087560"
+  default_prompt: "Usa $icomfly-mejora. Revisa por producto las caídas de los últimos siete días y propón reglas exactas para corregirlas."
+policy:
+  allow_implicit_invocation: true

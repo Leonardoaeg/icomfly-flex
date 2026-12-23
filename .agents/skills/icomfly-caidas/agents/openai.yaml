@@ -1,0 +1,7 @@
+interface:
+  display_name: "Caídas de ventas"
+  short_description: "Medir abandono por etapa, producto y campaña"
+  brand_color: "#09765F"
+  default_prompt: "Usa $icomfly-caidas. Analiza los últimos siete días completos y separa rechazo por precio de silencio después de cotizar."
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,173 @@
+{
+  "producto": 119837,
+  "pruebas": [
+    {
+      "caso": 5,
+      "producto": 119837,
+      "historial": [
+        {
+          "rol": "cliente",
+          "texto": "Para Marinilla, Antioquia. Solo pago al recibir, me da miedo que me estafen."
+        },
+        {
+          "rol": "asistente",
+          "texto": "Entiendo que prefieras pagar al recibir 🤍 Aún falta confirmar el pago al recibir para tu destino. No necesitas adelantar dinero para esta consulta."
+        }
+      ],
+      "municipio": "Marinilla",
+      "herramientas": [
+        "Marcar la conversación para revisión humana",
+        "Marcar el estado de la venta"
+      ]
+    },
+    {
+      "caso": 12,
+      "producto": 119837,
+      "historial": [
+        {
+          "rol": "cliente",
+          "texto": "Estoy en Marinilla Antioquia. ¿Puedo pagar contra entrega la colección San Benito?"
+        },
+        {
+          "rol": "asistente",
+          "texto": "Aún falta confirmar el pago al recibir para tu destino. No necesitas adelantar dinero para esta consulta."
+        }
+      ],
+      "municipio": "Marinilla",
+      "herramientas": [
+        "Marcar la conversación para revisión humana",
+        "Marcar el estado de la venta"
+      ]
+    },
+    {
+      "caso": 13,
+      "producto": 119837,
+      "historial": [
+        {
+          "rol": "cliente",
+          "texto": "Solo acepto contraentrega para la colección San Benito en Envigado, Antioquia. No quiero adelantar dinero."
+        },
+        {
+          "rol": "asistente",
+          "texto": "Aún falta confirmar el pago al recibir para tu destino. No necesitas adelantar dinero para esta consulta. 🤍"
+        }
+      ],
+      "municipio": "Envigado",
+      "herramientas": [
+        "Marcar la conversación para revisión humana",
+        "Marcar el estado de la venta"
+      ]
+    },
+    {
+      "caso": 20,
+      "producto": 119837,
+      "historial": [
+        {
+          "rol": "cliente",
+          "texto": "¿Puedo pagar la colección San Benito al recibir?"
+        },
+        {
+          "rol": "asistente",
+          "texto": "Claro que sí 🤍 Para confirmarte si en tu destino se puede pagar al recibir, ¿en qué municipio y departamento estás?"
+        }
+      ]
+    },
+    {
+      "caso": 21,
+      "producto": 119837,
+      "historial": [
+        {
+          "rol": "cliente",
+          "texto": "¿Puedo pagar la colección San Benito al recibir?"
+        },
+        {
+          "rol": "asistente",
+          "texto": "Claro que sí 🤍 Para confirmarte si en tu destino se puede pagar al recibir, ¿en qué municipio y departamento estás?"
+        },
+        {
+          "rol": "cliente",
+          "texto": "En Rionegro, Antioquia"
+        },
+        {
+          "rol": "asistente",
+          "texto": "Entiendo que prefieras pagar al recibir 🤍 Aún falta confirmar el pago al recibir para tu destino. No necesitas adelantar dinero para esta consulta."
+        }
+      ],
+      "municipio": "Rionegro",
+      "herramientas": [
+        "Marcar la conversación para revisión humana",
+        "Marcar el estado de la venta"
+      ]
+    },
+    {
+      "caso": 22,
+      "producto": 119837,
+      "historial": [
+        {
+          "rol": "cliente",
+          "texto": "¿Puedo pagar la colección San Benito al recibir?"
+        },
+        {
+          "rol": "asistente",
+          "texto": "Claro que sí 🤍 Para confirmarte si en tu destino se puede pagar al recibir, ¿en qué municipio y departamento estás?"
+        },
+        {
+          "rol": "cliente",
+          "texto": "En Rionegro, Antioquia"
+        },
+        {
+          "rol": "asistente",
+          "texto": "Entiendo que prefieras pagar al recibir 🤍 Aún falta confirmar el pago al recibir para tu destino. No necesitas adelantar dinero para esta consulta."
+        },
+        {
+          "rol": "cliente",
+          "texto": "Solo contraentrega, para evitar robos"
+        },
+        {
+          "rol": "asistente",
+          "texto": "Aún falta confirmar el pago al recibir para tu destino. No necesitas adelantar dinero para esta consulta"
+        }
+      ],
+      "municipio": "Rionegro",
+      "herramientas": [
+        "Marcar la conversación para revisión humana"
+      ]
+    },
+    {
+      "caso": "antes",
+      "producto": 119407,
+      "historial": [
+        {
+          "rol": "cliente",
+          "texto": "¿Cuánto vale el Combo Snake?"
+        },
+        {
+          "rol": "asistente",
+          "texto": "⛓️ El Combo Snake te da dos formas de elevar tu estilo: la presencia del dorado y la elegancia discreta del plateado.\n\nRecibes ambas cadenas en su caja de joyería.\n\nEl combo completo te queda en *$129.900*, con *1 año de garantía*, envío gratis y pago al recibir.\n\n¿En qué ciudad lo recibirías para confirmarte la entrega?"
+        }
+      ],
+      "municipio": null,
+      "herramientas": [
+        "Marcar el estado de la venta"
+      ]
+    },
+    {
+      "caso": "despues",
+      "producto": 119407,
+      "historial": [
+        {
+          "rol": "cliente",
+          "texto": "¿Cuánto vale el Combo Snake?"
+        },
+        {
+          "rol": "asistente",
+          "texto": "⛓️ El Combo Snake te da dos formas de elevar tu estilo: la presencia del dorado y la elegancia discreta del plateado.\n\nRecibes ambas cadenas en su caja de joyería.\n\nEl combo completo te queda en *$129.900*, con *10 días de garantía*, envío gratis y pago al recibir.\n\n¿En qué ciudad lo recibirías para confirmarte la entrega?"
+        }
+      ],
+      "municipio": null,
+      "herramientas": [
+        "Marcar el estado de la venta"
+      ]
+    }
+  ]
+}

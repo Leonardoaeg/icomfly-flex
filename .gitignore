@@ -1,0 +1,14 @@
+.env*
+.codex/
+config.toml
+*.pem
+*.key
+*.keystore
+*.zip
+*.apk
+node_modules/
+privado/
+respaldos/
+chats/
+.DS_Store
+Thumbs.db

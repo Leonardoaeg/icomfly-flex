@@ -1,0 +1,27 @@
+{
+  "product_id": 119837,
+  "is_active": true,
+  "delay_between_messages": 2,
+  "disparar_por_palabra_clave": false,
+  "messages": [
+    {
+      "type": "image",
+      "url": "https://pub-90121d4d6ea24fdf8034d8157e6f08d0.r2.dev/product-auto-responses/st_d7a0a94b41fe601d14dc9f96/119837/1797484205666_akluq5.png",
+      "caption": "¡Hola! 🤍 Soy Sofía, asesora virtual de Herencia Joyería.\n\nTe presento nuestra *Colección Legado San Benito* 🙏\n\nUna joya inspirada en la fe, ideal para llevar contigo o sorprender a alguien especial."
+    },
+    {
+      "type": "image",
+      "url": "https://pub-90121d4d6ea24fdf8034d8157e6f08d0.r2.dev/product-auto-responses/st_d7a0a94b41fe601d14dc9f96/119837/1797484300769_xbri5i.png",
+      "caption": "✨ *Recibes las 5 piezas por $149.900*\n\n💛 Cadena de tejido chino\n💛 Dije de San Benito con circones verdes\n💛 Pulsera de balines\n💛 Anillo de tres medallones\n💛 Par de topos a juego\n\n🚚 *Envío GRATIS* a destinos con cobertura."
+    },
+    {
+      "type": "image",
+      "url": "https://pub-90121d4d6ea24fdf8034d8157e6f08d0.r2.dev/product-auto-responses/st_d7a0a94b41fe601d14dc9f96/119837/1797484383665_mx3otq.png",
+      "caption": "😍 ¡Mira los detalles de cada pieza!\n\nSegún la ficha del proveedor, están elaboradas sobre una *base de plata 925 con 8 capas de oro de 18K*.\n\nUn acabado dorado de alto brillo que puedes lucir en cualquier ocasión. ✨"
+    },
+    {
+      "type": "text",
+      "content": "🤍 ¿En qué municipio y departamento te gustaría recibir tu colección?\n\nAsí verifico si tienes cobertura para *pagar al recibir*. 📦"
+    }
+  ]
+}

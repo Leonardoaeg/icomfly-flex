@@ -1,0 +1,30 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "author": {
+    "name": "Leonardo Eekhout"
+  },
+  "description": "Organiza productos en Markdown, prepara la bienvenida y las reglas de WhatsApp y audita conversaciones con el MCP icomgly disponible en Codex. Migra productos desde Lucid Bot y Lucid Sales.",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "brandColor": "#09233F",
+        "brandColorDark": "#39EDAE",
+        "capabilities": [],
+        "category": "Business & Operations",
+        "composerIcon": "./assets/icon.svg",
+        "defaultPrompt": [
+          "Nuevo producto. Crea mi MD de WhatsApp con ficha, bienvenida y reglas. Pregunta solo lo que falte.",
+          "Revisa un producto de iComfly y compara su ficha, precio, fotos y bienvenida sin modificarlo.",
+          "Audita las conversaciones de las últimas 24 horas por canal y prepara respuestas sin enviarlas."
+        ],
+        "developerName": "Leonardo Eekhout",
+        "displayName": "Operador iComfly",
+        "logo": "./assets/icon.svg",
+        "longDescription": "Convierte una foto, un enlace de Dropi o una ficha en un documento de venta. Prepara mensajes, reglas y pruebas por producto. Consulta y contrasta la tienda cuando icomgly está conectado. Di «vamos a migrar otro producto» para copiar desde Lucid Sales, vincular Dropi o Mastershop y activar la ficha, la venta por bot y la bienvenida en iComfly. La página pública es opcional. Pregunta por ella en cada producto y separa su publicación de la activación de WhatsApp.",
+        "shortDescription": "Productos y ventas en WhatsApp"
+      }
+    }
+  },
+  "name": "operador-icomfly",
+  "version": "1.4.0"
+}

@@ -1,0 +1,7 @@
+interface:
+  display_name: "Productos de iComfly"
+  short_description: "Subir, migrar y verificar productos de WhatsApp"
+  brand_color: "#09765F"
+  default_prompt: "Usa $icomfly-producto. Organiza el producto que te comparto y verifica si ya existe antes de cargarlo."
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,4 @@
+interface:
+  display_name: "iComfly paso a paso"
+  short_description: "Prepara productos y revisa cambios antes de aplicarlos"
+  default_prompt: "Usa $icomfly-guiado para configurar un producto de WhatsApp por etapas y mostrarme qué aprobar."

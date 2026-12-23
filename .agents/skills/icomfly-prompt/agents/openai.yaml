@@ -1,0 +1,7 @@
+interface:
+  display_name: "Prompt de WhatsApp"
+  short_description: "Ordenar la bienvenida, reglas y preguntas frecuentes"
+  brand_color: "#09765F"
+  default_prompt: "Usa $icomfly-prompt. Revisa la bienvenida y las reglas de este producto y entrega una versión lista para revisar."
+policy:
+  allow_implicit_invocation: true
