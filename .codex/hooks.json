@@ -1,0 +1,7 @@
+{
+  "description": "Sincronizar skills de Flex Clothing en el repositorio privado",
+  "hooks": {
+    "SessionStart": [{"hooks":[{"type":"command","command":"node sincronizar.mjs inicio","timeout":100,"statusMessage":"Actualizando skills de iComfly"}]}],
+    "Stop": [{"hooks":[{"type":"command","command":"node sincronizar.mjs fin","timeout":100,"statusMessage":"Sincronizando mejoras de los skills"}]}]
+  }
+}
