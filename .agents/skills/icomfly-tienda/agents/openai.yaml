@@ -1,0 +1,4 @@
+interface:
+  display_name: "iComfly · Nueva tienda"
+  short_description: "Alta guiada y chat independiente para cada tienda"
+  default_prompt: "Usa $icomfly-tienda para dar de alta otra tienda en mi cuenta y abrir su chat de gestión."
